@@ -1,0 +1,35 @@
+PRÁCTICAS DE SEGURIDAD PARA PLATAFORMAS DIGITALES COMUNITARIAS
+
+1. No exponer datos personales
+   - Implementar política de privacidad clara
+   - No mostrar información sensible en perfiles públicos
+   - Encriptar datos personales almacenados en bases de datos
+   - Cumplir con regulaciones de protección de datos (GDPR, LOPA, etc.)
+
+2. Proteger credenciales
+   - Requerir contraseñas fuertes y complejas
+   - Implementar autenticación de dos factores (2FA)
+   - Usar métodos seguros para almacenar contraseñas (hash + salt)
+   - Nunca transmitir contraseñas en texto plano
+   - Implementar control de acceso basado en roles (RBAC)
+
+3. Usar conexiones seguras
+   - Implementar HTTPS/SSL en toda la plataforma
+   - Usar certificados digitales válidos y actualizados
+   - Encriptar comunicaciones de datos sensibles
+   - Validar y sanitizar todas las entradas de usuario
+   - Implementar protección contra ataques CSRF y XSS
+
+4. Registrar accesos y auditoría
+   - Mantener registros detallados de acceso a la plataforma
+   - Documentar quién accedió, cuándo y qué acciones realizó
+   - Generar reportes de actividad sospechosa
+   - Realizar auditorías periódicas de seguridad
+   - Implementar alertas para actividades anormales
+
+5. Limitar acceso a información sensible
+   - Aplicar principio de "mínimo privilegio"
+   - Restringir acceso a datos solo a usuarios autorizados
+   - Crear niveles de acceso diferenciados según rol
+   - Separar información pública de información privada
+   - Proteger datos administrativos y de configuración del sistema

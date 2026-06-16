@@ -1,0 +1,31 @@
+INFORMACIÓN DEL SISTEMA
+
+Comando: uname -a
+¿Qué información muestra?
+- El comando uname -a muestra información completa del sistema operativo, incluyendo:
+  * Nombre del kernel (Linux)
+  * Nombre del host (computadora)
+  * Versión del kernel
+  * Fecha de compilación del kernel
+  * Tipo de arquitectura del procesador (x86_64, arm, etc.)
+
+Comando: whoami
+¿Qué información muestra?
+- El comando whoami muestra el nombre del usuario actual que está conectado en la terminal.
+- Es útil para verificar con qué usuario se están ejecutando los comandos.
+
+¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+
+Es fundamental conocer información del sistema cuando se administra un servidor porque:
+
+1. Compatibilidad: Permite saber qué versión del kernel se está ejecutando y asegurar que las aplicaciones sean compatibles.
+
+2. Seguridad: Ayuda a identificar versiones desactualizado o vulnerables del sistema operativo que requieren parches.
+
+3. Administración de usuarios: Saber quién está conectado es crucial para auditoría, seguridad y prevención de accesos no autorizados.
+
+4. Soporte técnico: Facilita resolver problemas específicos del sistema cuando se necesita contactar con soporte técnico.
+
+5. Planificación: Permite determinar si el hardware actual es suficiente para mantener el servidor funcionando correctamente.
+
+6. Cumplimiento: Es necesario documentar la configuración del sistema para auditorías de seguridad y cumplimiento normativo.
